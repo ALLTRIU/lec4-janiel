@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Lección 4 - Janiel{% endblock %}
+
+{% block content %}
+    <h1>Bienvenido al Sistema</h1>
+    <p><strong>Estudiante:</strong> {{ user.name }}</p>
+    <p><strong>Curso:</strong> {{ user.course }}</p>
+    <p><strong>Lección:</strong> {{ user.lesson }}</p>
+    
+    <div style="background-color: #f0f0f0; padding: 10px;">
+        <p>Estado de la Base de Datos: <strong>Conectada (Simulada)</strong></p>
+    </div>
+{% endblock %}
